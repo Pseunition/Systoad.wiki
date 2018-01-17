@@ -1,0 +1,1 @@
+Welcome to the Systoad wiki! Systoad is an incredibly powerful method to cracking user credentials threw a new protocol called "toad" which fetches individual pieces of databases through HTTP cookies.
